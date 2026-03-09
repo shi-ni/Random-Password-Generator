@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Randome pass generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="toast">Text Copied!</div>
+    <div class="container">
+    <h1 class="title">Password Generator</h1>
+
+    <div class="select">
+        <h2>Select fields:</h2>
+        <label for="upper">
+            <input type="checkbox" name="upper" id="upper"> <span>Upper case</span>
+        </label>
+
+        <label for="lower">
+            <input type="checkbox" name="lower" id="lower"> <span>Lower case</span>
+        </label>
+
+        <label for="num">
+            <input type="checkbox" name="num" id="num"> <span>Numbers</span>
+        </label>
+
+        <label for="special">
+            <input type="checkbox" name="special" id="special"> <span>Special characters</span>
+        </label>
+
+        <label for="length">
+            <input type="Number" id="length" placeholder="Enter length" value="">  
+        </label>
+
+        <button class="btn" id="btn1">Generate password</button>
+    </div>
+
+
+
+    <div class="display">
+        <h1>Password:</h1>
+        <p id="copy-text"></p>
+        <img onclick="copyToClipBoard()" src="copy-icon.png" alt="">
+        
+    </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
