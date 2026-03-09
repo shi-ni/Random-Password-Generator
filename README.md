@@ -2,6 +2,10 @@
 
 A simple, clean web-based password generator that creates secure random passwords based on user-selected criteria.
 
+## Preview
+
+![Random Password Generator Screenshot](ss.png)
+
 ## Features
 
 - **Uppercase Letters** — Include A-Z characters in the generated password
